@@ -1,0 +1,5 @@
+PyQt5>=5.15
+pygame>=2.6
+requests>=2.31
+opencv-python>=4.10
+ultralytics>=8.3
