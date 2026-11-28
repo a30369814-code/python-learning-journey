@@ -79,3 +79,16 @@ python 04_gui_projects/digital_clock.py
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+
+## Repository overview
+
+Python learning exercises and practical projects.
+
+**Topics:** `python` · `learning` · `programming` · `desktop-app`
+
+## Project visual
+
+![Illustrative project preview](https://raw.githubusercontent.com/Artificial-Intelligence-CS3081/AI/main/CS3081/Portfolio/assets/project-images/python.png)
+
+*Portfolio illustration, not a verified screenshot of the running application.*
+
